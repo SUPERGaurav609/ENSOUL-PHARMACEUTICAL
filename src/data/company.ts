@@ -16,7 +16,7 @@ export const COMPANY_INFO = {
   email: 'ensoulpharmaceutical@gmail.com',
   emailHref: 'mailto:ensoulpharmaceutical@gmail.com',
   businessHours: 'Mon – Sat: 9:30 AM – 6:30 PM',
-  mumbaiOfficeLabel: 'Mumbai Branch Office',
+  mumbaiOfficeLabel: 'Head Office',
   mumbaiAddressLine1: 'X1-1, MEM/95/RN/886, MD, Rafik Nagar, Part-2',
   mumbaiAddressLine2: 'Shivaji Nagar, Govandi, Mumbai - 400043',
   mumbaiStateCountry: 'Maharashtra, India',

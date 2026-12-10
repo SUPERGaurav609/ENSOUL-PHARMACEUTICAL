@@ -89,6 +89,19 @@ export function Footer() {
 
         {/* Office & Contact Info */}
         <div className="space-y-4 lg:col-span-4">
+          {/* Head Office (Mumbai) */}
+          <h3 className="text-xs font-bold uppercase tracking-widest text-emerald-300">
+            {COMPANY_INFO.mumbaiOfficeLabel}
+          </h3>
+          <div className="space-y-3 rounded-2xl border border-white/10 bg-white/[0.07] p-5 backdrop-blur-sm">
+            <div className="flex flex-col items-center gap-1.5 text-sm text-emerald-50 lg:flex-row lg:items-start lg:gap-3">
+              <MapPinIcon className="mt-0.5 h-4 w-4 shrink-0 text-[#ff7b7b]" />
+              <p className="leading-relaxed">
+                {COMPANY_INFO.mumbaiAddressLine1}, {COMPANY_INFO.mumbaiAddressLine2}
+              </p>
+            </div>
+          </div>
+
           <h3 className="text-xs font-bold uppercase tracking-widest text-emerald-300">
             {COMPANY_INFO.officeLabel}
           </h3>
@@ -128,19 +141,6 @@ export function Footer() {
             <div className="flex items-center justify-center gap-2.5 border-t border-white/10 pt-2.5 text-xs text-emerald-200/90 lg:justify-start lg:gap-3">
               <ClockIcon className="h-4 w-4 shrink-0 text-emerald-300" />
               <span>{COMPANY_INFO.businessHours}</span>
-            </div>
-          </div>
-
-          {/* Mumbai Branch Office */}
-          <h3 className="text-xs font-bold uppercase tracking-widest text-emerald-300">
-            {COMPANY_INFO.mumbaiOfficeLabel}
-          </h3>
-          <div className="space-y-3 rounded-2xl border border-white/10 bg-white/[0.07] p-5 backdrop-blur-sm">
-            <div className="flex flex-col items-center gap-1.5 text-sm text-emerald-50 lg:flex-row lg:items-start lg:gap-3">
-              <MapPinIcon className="mt-0.5 h-4 w-4 shrink-0 text-[#ff7b7b]" />
-              <p className="leading-relaxed">
-                {COMPANY_INFO.mumbaiAddressLine1}, {COMPANY_INFO.mumbaiAddressLine2}
-              </p>
             </div>
           </div>
         </div>

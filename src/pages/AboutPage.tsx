@@ -126,7 +126,8 @@ export function AboutPage() {
                 <div className="mt-5 flex items-center gap-2.5 rounded-none border border-slate-200 bg-[#F7F8F7] px-4 py-3 text-xs font-medium text-slate-700">
                   <MapPinIcon className="h-4 w-4 shrink-0 text-[#F70303]" />
                   <span>
-                    {COMPANY_INFO.addressLine2}, {COMPANY_INFO.stateCountry}
+                    <strong>{COMPANY_INFO.mumbaiOfficeLabel}:</strong>{' '}
+                    {COMPANY_INFO.mumbaiAddressLine2}, {COMPANY_INFO.mumbaiStateCountry}
                   </span>
                 </div>
               </div>
@@ -254,14 +255,22 @@ export function AboutPage() {
             <div className="grid items-center gap-8 lg:grid-cols-12">
               <div className="space-y-3 lg:col-span-8">
                 <p className="text-xs font-bold uppercase tracking-widest text-emerald-200">
-                  {COMPANY_INFO.officeLabel}
+                  {COMPANY_INFO.mumbaiOfficeLabel} &amp; {COMPANY_INFO.officeLabel}
                 </p>
                 <h2 className="text-2xl font-bold sm:text-3xl">{COMPANY_INFO.name}</h2>
                 <div className="space-y-2 pt-1 text-sm text-emerald-50">
                   <p className="flex items-start gap-2.5">
                     <MapPinIcon className="mt-0.5 h-4 w-4 shrink-0 text-[#ff7b7b]" />
                     <span>
-                      {COMPANY_INFO.fullAddress} ({COMPANY_INFO.stateCountry})
+                      <strong>{COMPANY_INFO.mumbaiOfficeLabel}:</strong>{' '}
+                      {COMPANY_INFO.mumbaiFullAddress}
+                    </span>
+                  </p>
+                  <p className="flex items-start gap-2.5">
+                    <MapPinIcon className="mt-0.5 h-4 w-4 shrink-0 text-emerald-300" />
+                    <span>
+                      <strong>{COMPANY_INFO.officeLabel}:</strong> {COMPANY_INFO.fullAddress} (
+                      {COMPANY_INFO.stateCountry})
                     </span>
                   </p>
                   <p className="flex items-center gap-2.5">
